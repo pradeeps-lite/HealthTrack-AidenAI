@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HealthTrack — AidenAI AI/ML Intern Build Round
 
 A responsive patient symptom-tracking prototype built with **FastAPI, SQLAlchemy, SQLite, HTML, CSS and JavaScript**. Patients can record symptoms, review a chronological history, see a 30-day severity trend, and download a PDF summary for discussion with a healthcare professional.
@@ -207,3 +208,7 @@ Suggested follow-up commits:
 | 9:30–10:00 | Summarize design choices, prototype limitations and AI disclosure. |
 
 Keep the webcam on, share the running application, speak in your own words, and show the code for about 1–2 minutes. Do not read the README verbatim.
+=======
+# HealthTrack-AidenAI
+HealthTrack: Patient symptom tracking and trend insights using FastAPI
+>>>>>>> ee36e9dceff1e3bc81e6bb555e73c7051b9cafe8
