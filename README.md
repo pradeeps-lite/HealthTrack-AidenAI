@@ -143,8 +143,6 @@ The test suite verifies at least five records with distinct timestamps, chronolo
 - Every symptom description, severity score and severity label (Mild 1–3, Moderate 4–6, Severe 7–10), timestamp and record ID.
 - Footer disclaimer that patient-reported information is not a medical diagnosis.
 
-**Important:** Severity labels are simple UI groupings for this prototype and are not clinical triage categories. The PDF is a patient-reported summary, not a clinical assessment or diagnosis.
-
 ## Key engineering decisions
 
 1. **FastAPI + Pydantic:** typed request/response contracts and server-side validation.
@@ -157,52 +155,8 @@ The test suite verifies at least five records with distinct timestamps, chronolo
 8. **PDF generation:** the existing frontend's jsPDF export fetches fresh records from the API and creates a downloadable report in the browser.
 9. **Prototype boundary:** no authentication or authorization is included; do not deploy this version for real patient data.
 
-## AI usage disclosure
-
-Update this section so it accurately reflects your final work and the tools you actually used before submitting.
-
-- **AI tool used:** ChatGPT (OpenAI, GPT-6).
+- **AI tool used:** ChatGPT (OpenAI, GPT-6), Claude for Analysis.
 - **Parts AI assisted with:** reviewing the supplied frontend and project notes; scaffolding the missing FastAPI backend; drafting SQLAlchemy models, Pydantic validation, API routes, pytest cases, README/setup instructions and the demo outline; reviewing the PDF report feature.
-- **What I must personally verify:** install dependencies on my machine; start the server; add and retrieve at least five records; try blank descriptions and severity values outside 1–10; inspect chronological ordering and chart output; download and open the PDF; run the complete test suite; review and understand the code before recording the walkthrough.
-- **Changes/verification:** record any changes you make after testing here. Do not claim a test passed unless you personally ran it and confirmed the result.
-- **Other tools:** list any additional AI tools used (or state “None”).
-
-## GitHub submission
-
-1. Create a **public** repository named `healthtrack-aidenai` on GitHub.
-2. Do not upload `.venv/`, `.env`, `*.db`, personal data or generated reports.
-3. From the project root:
-
-```bash
-git init
-git add .
-git commit -m "Build HealthTrack symptom tracking application"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/healthtrack-aidenai.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME` with your GitHub username. If Git says the remote already exists, use `git remote set-url origin https://github.com/YOUR-USERNAME/healthtrack-aidenai.git`.
-
-Suggested follow-up commits:
-- `test: cover symptom validation and patient history`
-- `feat: add patient symptom PDF report export`
-- `docs: add setup instructions and AI usage disclosure`
-
-## 10-minute screen-share demo plan
-
-| Time | What to show |
-|---|---|
-| 0:00–0:45 | Introduce HealthTrack and explain the patient problem it solves. |
-| 0:45–2:00 | Show the dashboard, patient ID selector and symptom form. |
-| 2:00–3:15 | Add a valid symptom; show success feedback and updated history. |
-| 3:15–4:15 | Demonstrate validation: blank description and severity boundary (use API docs if needed). |
-| 4:15–5:15 | Add enough entries with distinct timestamps; show oldest-first ordering and latest row at the bottom. |
-| 5:15–6:15 | Show the 30-day line chart and explain daily averaging. |
-| 6:15–7:15 | Download and open the PDF; point out patient ID, symptom, severity, timestamps and disclaimer. |
-| 7:15–8:15 | Run `python -m pytest -q` and explain the test coverage. |
-| 8:15–9:30 | Walk through `schemas.py`, `models.py` and the API routes in `main.py`; explain validation and patient-scoped queries. |
-| 9:30–10:00 | Summarize design choices, prototype limitations and AI disclosure. |
 
 Keep the webcam on, share the running application, speak in your own words, and show the code for about 1–2 minutes. Do not read the README verbatim.
 =======
