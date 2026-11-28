@@ -157,9 +157,3 @@ The test suite verifies at least five records with distinct timestamps, chronolo
 
 - **AI tool used:** ChatGPT (OpenAI, GPT-6), Claude for Analysis.
 - **Parts AI assisted with:** reviewing the supplied frontend and project notes; scaffolding the missing FastAPI backend; drafting SQLAlchemy models, Pydantic validation, API routes, pytest cases, README/setup instructions and the demo outline; reviewing the PDF report feature.
-
-Keep the webcam on, share the running application, speak in your own words, and show the code for about 1–2 minutes. Do not read the README verbatim.
-=======
-# HealthTrack-AidenAI
-HealthTrack: Patient symptom tracking and trend insights using FastAPI
->>>>>>> ee36e9dceff1e3bc81e6bb555e73c7051b9cafe8
