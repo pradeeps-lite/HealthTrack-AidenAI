@@ -143,6 +143,36 @@ The test suite verifies at least five records with distinct timestamps, chronolo
 - Every symptom description, severity score and severity label (Mild 1–3, Moderate 4–6, Severe 7–10), timestamp and record ID.
 - Footer disclaimer that patient-reported information is not a medical diagnosis.
 
+# ⚠️ Important Notice – Data Storage & Usage
+
+HealthTrack is an academic project developed for demonstration, testing, and educational purposes only.
+
+The application currently uses SQLite for temporary data storage.
+
+In the deployed Vercel environment, the database is stored in a temporary /tmp directory.
+
+Data persistence is not guaranteed. Records may be lost when the serverless environment restarts, changes, or is redeployed.
+
+Permanent database storage and long-term data management have not yet been implemented.
+
+No real patient records or sensitive personal health information should be entered into this application.
+
+Users are advised to use only sample, dummy, or test data while exploring the application.
+
+This application is a prototype and is not intended for actual medical diagnosis, treatment, or emergency healthcare decisions.
+
+Future Improvements
+
+Integration with a managed PostgreSQL database for persistent storage.
+
+Secure authentication and role-based access control.
+
+Data encryption and improved privacy protection.
+
+Reliable backup and recovery mechanisms.
+
+Disclaimer: This project is intended solely for academic evaluation and technology demonstration. It must not be used to store, process, or manage real patient health information.
+
 ## Key engineering decisions
 
 1. **FastAPI + Pydantic:** typed request/response contracts and server-side validation.
