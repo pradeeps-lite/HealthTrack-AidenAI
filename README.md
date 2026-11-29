@@ -185,5 +185,32 @@ Disclaimer: This project is intended solely for academic evaluation and technolo
 8. **PDF generation:** the existing frontend's jsPDF export fetches fresh records from the API and creates a downloadable report in the browser.
 9. **Prototype boundary:** no authentication or authorization is included; do not deploy this version for real patient data.
 
-- **AI tool used:** ChatGPT (OpenAI, GPT-6), Claude for Analysis.
-- **Parts AI assisted with:** reviewing the supplied frontend and project notes; scaffolding the missing FastAPI backend; drafting SQLAlchemy models, Pydantic validation, API routes, pytest cases, README/setup instructions and the demo outline; reviewing the PDF report feature.
+# AI Usage Disclosure
+
+AI tools were used during the development of HealthTrack.
+
+Tools Used: ChatGPT, Google Gemini for layout design
+
+Areas where AI assistance was used:
+
+Project architecture and application structure.
+
+Assistance with FastAPI backend development and API implementation.
+
+Frontend development and UI improvements.
+
+Debugging deployment issues and configuring Vercel.
+
+README documentation and project explanations.
+
+Verification and modifications:
+
+Reviewed and tested the application locally and after deployment.
+
+Verified API functionality and symptom submission.
+
+Tested the frontend and corrected deployment-related issues.
+
+Reviewed the generated code and made changes to ensure the application met the assignment requirements.
+
+# AI was used as a development assistant. The final application was tested and verified by the developer.
